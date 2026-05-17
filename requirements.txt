@@ -14,3 +14,7 @@ streamlit>=1.35.0
 xgboost>=2.0.3
 markupsafe>=2.1.5
 zenml>=0.94.0
+sklearn
+pandas
+numpy
+mlflow
